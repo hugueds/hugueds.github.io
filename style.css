@@ -4,7 +4,7 @@
   --paper: #fff7e6;
   --accent: #67f3ce;
   --line: #293150;
-  --landscape: url(art/dusk.png);
+  --landscape: url(art/dusk.png?v=02bcdaf5a7);
   --panel: #101731;
   --copy: #d4d9ec;
   --control: #0e152dbb;
@@ -17,7 +17,7 @@
   --line: #344e67;
   --paper: #e3edf6;
   --copy: #cad8e8;
-  --landscape: url(art/day.png);
+  --landscape: url(art/day.png?v=1c7c36ae93);
 }
 [data-scene="day"] h1 img { filter: brightness(.9) drop-shadow(0 5px #14243a) }
 [data-scene="day"] .scene i { display: none }

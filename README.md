@@ -15,6 +15,9 @@ file skips Jekyll processing.
 
 ## Editing
 
+After editing images, CSS or JavaScript, run `python3 scripts/version_assets.py`
+to refresh content hashes in asset URLs. Commit the updated references with the assets.
+
 - Update the introduction, profile links and hobbies in `index.html`.
 - Shared styles live in `style.css`. Pixel artwork is in `art/` and the animation
   code is in `atmosphere.js`. No scripts are needed for navigation.
