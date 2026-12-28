@@ -1,15 +1,13 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Blog on Hugo Peres - Software Developer</title>
+    <title>Blog on Hugo Peres - Software Engineer</title>
     <link>https://hugueds.github.io/pt/blog/</link>
-    <description>Recent content in Blog on Hugo Peres - Software Developer</description>
-    <generator>Hugo -- gohugo.io</generator>
+    <description>Recent content in Blog on Hugo Peres - Software Engineer</description>
     <language>pt-br</language>
-    <copyright>Copyright &amp;copy; 2020 a hugo theme by [somrat](https://somrat.netlify.com)</copyright>
     <lastBuildDate>Tue, 25 May 2021 00:24:24 -0300</lastBuildDate><atom:link href="https://hugueds.github.io/pt/blog/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Ola_Mundo.md</title>
+      <title>Olá Mundo!</title>
       <link>https://hugueds.github.io/pt/blog/hello-world/</link>
       <pubDate>Tue, 25 May 2021 00:24:24 -0300</pubDate>
       

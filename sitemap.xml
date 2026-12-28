@@ -1,18 +1,10 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  
-  <sitemap>
-    <loc>https://hugueds.github.io/en/sitemap.xml</loc>
-    
-      <lastmod>2021-05-25T00:24:24-03:00</lastmod>
-    
-  </sitemap>
-  
-  <sitemap>
-    <loc>https://hugueds.github.io/pt/sitemap.xml</loc>
-    
-      <lastmod>2021-05-25T00:24:24-03:00</lastmod>
-    
-  </sitemap>
-  
-</sitemapindex>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://hugueds.github.io/</loc></url>
+  <url><loc>https://hugueds.github.io/blog/</loc></url>
+  <url><loc>https://hugueds.github.io/pt/blog/</loc></url>
+  <url><loc>https://hugueds.github.io/blog/2021/hello-world/</loc></url>
+  <url><loc>https://hugueds.github.io/pt/blog/hello-world/</loc></url>
+  <url><loc>https://hugueds.github.io/blog/2021/snap7-intro/</loc></url>
+  <url><loc>https://hugueds.github.io/blog/2021/open-protocol/</loc></url>
+</urlset>
