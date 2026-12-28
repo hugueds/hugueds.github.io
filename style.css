@@ -107,34 +107,25 @@ nav button:hover { color: var(--accent); border-color: currentColor }
   @keyframes fire { 0%, 75% { opacity: .2 } 35%, 100% { opacity: .95 } }
 }
 .intro { padding-block: clamp(46px, 6.6vw, 115px) 100px }
-.hello { font: bold clamp(20px, 1.85vw, 29px) var(--mono) }
-.intro h1 { margin: 20px 0 14px; width: min(43vw, 620px) }
+.hello { font: bold clamp(18px, 1.65vw, 26px) var(--mono) }
+.intro h1 { margin: 16px 0 12px; width: min(38vw, 550px) }
 h1 img { display: block; width: 100%; height: auto; filter: drop-shadow(0 6px #403767) }
 .role {
   color: var(--accent);
-  font: bold clamp(20px, 2vw, 32px)/1.35 var(--mono);
+  font: bold clamp(18px, 1.8vw, 28px)/1.35 var(--mono);
   letter-spacing: -.045em;
 }
 .role span { letter-spacing: -.14em; margin-right: .2em }
 .bio {
-  margin: 23px 0 32px;
-  max-width: min(39vw, 490px);
-  font-size: clamp(17px, 1.35vw, 21px);
+  margin: 18px 0 0;
+  max-width: min(36vw, 450px);
+  font-size: clamp(16px, 1.2vw, 19px);
   color: var(--copy);
   text-wrap: pretty;
 }
-.actions { justify-content: start; gap: 14px }
-.actions a {
-  height: 52px;
-  min-width: 52px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border-radius: 8px;
-  border: 1px solid var(--border);
-  background: var(--control);
-}
-.actions a:hover { border-color: var(--accent) }
+.actions { margin: 0 auto 0 24px; gap: 4px }
+.actions a { display: grid; place-items: center; width: 42px; height: 42px }
+.actions svg { width: 23px; height: 23px }
 #hobbies { padding-block: 42px 80px }
 #hobbies ul {
   display: grid;
@@ -169,18 +160,18 @@ hr { border: 0; border-top: 1px solid var(--line); margin-block: 30px }
   .wrap { width: 88% }
   #hobbies ul { grid-template-columns: repeat(2, 1fr); gap: 14px }
   .intro { padding-block: 45px 80px }
-  .bio { max-width: 43vw }
+  .bio { max-width: 39vw }
   .scene { background-position: 60% bottom }
 }
 @media (max-width: 850px) {
   .brand { font-size: 18px; gap: 6px }
   nav { font-size: 14px }
   .intro { padding-block: 45px 0 }
-  .intro h1 { width: min(85vw, 510px) }
-  .bio { max-width: 480px; margin: 18px 0 24px }
+  .intro h1 { width: min(76vw, 455px) }
+  .bio { max-width: 450px; margin-top: 14px }
   .scene {
     position: relative;
-    margin-top: -20px;
+    margin-top: 12px;
     height: min(85vw, 480px);
     background-size: auto 100%;
     background-position: right bottom;
@@ -189,15 +180,15 @@ hr { border: 0; border-top: 1px solid var(--line); margin-block: 30px }
   .scene canvas { width: auto }
   .scene::after { display: none }
   .scene i { left: calc(100% - min(45.65vw, 258px)) }
-  .actions { gap: 12px }
-  .actions a { height: 46px; min-width: 46px }
+  .actions { margin-left: 12px }
 }
 @media (max-width: 580px) {
   .brand { font-size: 0; gap: 0 }
+  .actions { gap: 0; margin-left: 6px }
   nav { gap: 3vw; font-size: 13px }
   nav button { padding: 7px }
   .intro { padding-top: 32px }
-  .role { font-size: clamp(17px, 5.2vw, 22px) }
+  .role { font-size: clamp(16px, 4.8vw, 20px) }
   footer { flex-wrap: wrap; gap: 10px }
   #hobbies ul { grid-template-columns: 1fr }
   #hobbies li { display: grid; grid-template-columns: 48px 1fr; column-gap: 16px }
@@ -205,9 +196,12 @@ hr { border: 0; border-top: 1px solid var(--line); margin-block: 30px }
   #hobbies h3 { margin: 0 }
   #hobbies { padding-block: 10px 45px }
 }
-@media (max-width: 360px) {
-  nav { gap: 7px }
-  .actions { gap: 8px }
+@media (max-width: 385px) {
+  header.wrap { width: 94% }
+  nav { gap: 6px }
+  .actions { margin-left: 0 }
+  .actions a { width: 36px }
+  .actions svg { width: 21px; height: 21px }
 }
 .sr-only {
   position: absolute;
