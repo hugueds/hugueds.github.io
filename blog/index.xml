@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Blog on Hugo Peres - Software Engineer</title>
+    <title>Programming blog · Hugo Peres</title>
     <link>https://hugueds.github.io/blog/</link>
-    <description>Recent content in Blog on Hugo Peres - Software Engineer</description>
+    <description>Programming notes by Hugo Peres, from Hello World examples in five languages to early notes on industrial automation.</description>
     <language>en-us</language>
     <lastBuildDate>Tue, 25 May 2021 00:24:24 -0300</lastBuildDate><atom:link href="https://hugueds.github.io/blog/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Hello, World!</title>
       <link>https://hugueds.github.io/blog/2021/hello-world/</link>
       <pubDate>Tue, 25 May 2021 00:24:24 -0300</pubDate>
-      
+
       <guid>https://hugueds.github.io/blog/2021/hello-world/</guid>
-      <description>Hello, World! I was wondering on how many times we bump into this subject when we start in the programming carrer.</description>
+      <description>Compare a browser greeting with short Python, C# and C programs in my first programming post.</description>
     </item>
-    
+
   </channel>
 </rss>

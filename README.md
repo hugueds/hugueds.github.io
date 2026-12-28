@@ -15,9 +15,27 @@ file skips Jekyll processing.
 
 ## Editing
 
-- Update the introduction, profile links and selected projects in `index.html`.
-- Shared styles live in `style.css`. Pixel artwork is in `art/` and the optional
-  Web Audio melody is in `music.js`. No scripts are needed for navigation.
+- Update the introduction, profile links and hobbies in `index.html`.
+- Shared styles live in `style.css`. Pixel artwork is in `art/` and the animation
+  code is in `atmosphere.js`. No scripts are needed for navigation.
 - Blog pages are plain HTML. Keep the blog indexes, RSS feeds and
   `sitemap.xml` in sync when adding posts. Old placeholder URLs redirect to
   the archive. The English and Portuguese Hello World posts retain their URLs.
+- The homepage and published posts include JSON-LD. Keep the profile and
+  article metadata consistent with the visible text. The social preview
+  image is `art/share.png` (1200 × 630).
+- Keep language alternates reciprocal. Leave unfinished outlines and test
+  posts out of the sitemap and mark them `noindex` until ready to publish.
+- Open `/404.html` directly to preview the error page locally. GitHub Pages
+  serves it for missing URLs.
+- The landscape button switches between night and day. The homepage
+  remembers the selection in local storage when available. Without scripts
+  it shows the night scene. The blog retains its dark reading theme.
+
+## Aurora preview
+
+Open [the test page](http://localhost:8000/admin/) to see an animated
+canvas over `art/dusk.png`. The homepage uses the same aurora at night
+and animates birds, clouds and reflections during the day.
+Both pages pause when hidden and start paused for reduced motion. This preview is unlisted and marked `noindex`.
+Anyone with the URL can access it if the site is published.
